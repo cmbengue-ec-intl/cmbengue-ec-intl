@@ -32,4 +32,4 @@ My website lists my [research](https://cmbengue-ec-intl.github.io/research/) and
 
 ## Contact
 
-[Website](https://cmbengue.org) · [Email](mailto:cmbengue@ec-intl.com) · [LinkedIn](https://www.linkedin.com/in/cmbengue/) · [Google Scholar](https://scholar.google.com/citations?user=oHootLcAAAAJ&hl=en)
+[Website](https://cmbengue.org) · [Email](mailto:cheikh@mbengue.me) · [LinkedIn](https://www.linkedin.com/in/cmbengue/) · [Google Scholar](https://scholar.google.com/citations?user=oHootLcAAAAJ&hl=en)
